@@ -1,0 +1,5 @@
+CONNECTION_STRING = "postgresql+psycopg2://akash.kumar:India%40123@localhost:5432/doc_summary_qa"
+DNS_TYPE_CONNECTION_STRING =  "postgresql://akash.kumar:India%40123@localhost:5432/doc_summary_qa"
+MODEL = "deepseek-r1:8b"
+EMBEDDING_MODEL =  "bge-m3"
+COLLECTION_NAME = "langchain_pg_embedding"
